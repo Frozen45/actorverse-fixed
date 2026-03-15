@@ -1,24 +1,29 @@
 {
+  "version": 2,
   "buildCommand": "pnpm build",
   "outputDirectory": "dist/public",
   "env": {
     "NODE_ENV": "production"
   },
   "functions": {
-    "server/_core/index.ts": {
+    "server/index.ts": {
       "runtime": "nodejs20.x",
       "memory": 1024,
       "maxDuration": 60
     }
   },
-  "routes": [
+  "rewrites": [
     {
-      "src": "/api/(.*)",
-      "dest": "server/_core/index.ts"
+      "source": "/api/(.*)",
+      "destination": "server/index.ts"
     },
     {
-      "src": "/(.*)",
-      "dest": "/index.html"
+      "source": "/trpc/(.*)",
+      "destination": "server/index.ts"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
     }
   ]
 }
