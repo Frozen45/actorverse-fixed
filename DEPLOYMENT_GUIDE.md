@@ -6,7 +6,7 @@
 
 - Аккаунт на [GitHub](https://github.com) (бесплатно)
 - Аккаунт на [Vercel](https://vercel.com) (бесплатно)
-- Ваш API ключ Vercel (у вас уже есть: `vck_39QBa6SHmI3bRklLWkE7JKPqlssrz6D3InpkYIc6r2Lz04qqqv1ZSRd3`)
+- Ваш API ключ Vercel (если требуется для CLI)
 
 ## 🔧 Шаг 1: Создание GitHub репозитория
 
