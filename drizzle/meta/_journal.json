@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1773573411617,
+      "tag": "0000_majestic_mother_askani",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1773573831305,
+      "tag": "0001_glossy_true_believers",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1773575537726,
+      "tag": "0002_public_stingray",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1773579211952,
+      "tag": "0003_tiresome_sway",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1773579325660,
+      "tag": "0004_perpetual_magus",
+      "breakpoints": true
+    }
+  ]
+}

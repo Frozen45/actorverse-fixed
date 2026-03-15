@@ -1,0 +1,24 @@
+{
+  "query": "SELECT id, openId, name, email, role FROM users LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2HAqEzP74LVbjNW.root --database AKS7vbvaZMLEeGdAKigXVW --execute SELECT id, openId, name, email, role FROM users LIMIT 10;",
+  "rows": [
+    {
+      "id": "1",
+      "openId": "HHBsnu7Rx2qgm9GqM4wZwu",
+      "name": "Sergey Petryuk",
+      "email": "sergey89958840883@gmail.com",
+      "role": "admin"
+    },
+    {
+      "id": "25",
+      "openId": "gPm8WrzFf3ELmgGKrJxeoB",
+      "name": "Sergey Petryuk",
+      "email": "robinzon444@gmail.com",
+      "role": "user"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\topenId\tname\temail\trole\n1\tHHBsnu7Rx2qgm9GqM4wZwu\tSergey Petryuk\tsergey89958840883@gmail.com\tadmin\n25\tgPm8WrzFf3ELmgGKrJxeoB\tSergey Petryuk\trobinzon444@gmail.com\tuser\n",
+  "stderr": "",
+  "execution_time_ms": 493
+}

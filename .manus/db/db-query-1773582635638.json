@@ -1,0 +1,9 @@
+{
+  "query": "DROP TABLE IF EXISTS `purchases`;\nDROP TABLE IF EXISTS `order_items`;\nDROP TABLE IF EXISTS `orders`;\nDROP TABLE IF EXISTS `cart_items`;\nDROP TABLE IF EXISTS `licenses`;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2HAqEzP74LVbjNW.root --database AKS7vbvaZMLEeGdAKigXVW --execute DROP TABLE IF EXISTS `purchases`;\nDROP TABLE IF EXISTS `order_items`;\nDROP TABLE IF EXISTS `orders`;\nDROP TABLE IF EXISTS `cart_items`;\nDROP TABLE IF EXISTS `licenses`;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 5398
+}
